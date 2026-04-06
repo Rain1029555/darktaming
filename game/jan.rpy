@@ -255,6 +255,7 @@ z "我坠入温暖柔软的床陷入昏睡."
     
     # 时间推进（主线消耗3天）
 $ advance_time(1)
+$ reset_day()
 $ current_day_formatted = get_day_formatted()
 $ show_main_event = False  # 主线已显示
     
@@ -303,6 +304,7 @@ label bed_event_jan_1:
     $ zx += 5
     $ qm += 3
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "十索尔似乎睡得很安稳,我小心地起身去工作没有吵醒她。"
@@ -340,6 +342,7 @@ label bed_event_jan_2:
     $ vx += 10
     $ qm += 4
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "她没有再说下去，只是继续看着月亮。"
@@ -389,6 +392,7 @@ label bed_event_jan_3:
     $ qm += 10
     $ sc += 3
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "她没有再说话，只是蜷缩起来，像受伤的动物。"
@@ -427,6 +431,7 @@ label desk_event_jan:
     
     $ vx += 8
     $ advance_time(2)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "两天里,她看完了三本书。"
@@ -505,6 +510,7 @@ label table_event_jan_1:
     $ qm += 12
     $ sc += 2
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "她看你的眼神变得复杂，有感激，也有困惑。"
@@ -549,6 +555,7 @@ label table_event_jan_2:
     $ qm += 5
     $ sc += 3
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "她喝得很干净,连杯壁都仔细舔过。"
@@ -602,6 +609,7 @@ label table_event_jan_3:
     $ sc += 4
     $ vx += 3
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     
     z "她小口吃着兔肉，动作很优雅，完全不像传说中的野蛮血族。"
@@ -655,6 +663,7 @@ label door_event_jan_1_1:
     $ qm += 4
     $ vx += 2
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     call check_month_change
     call show_interact_panel
@@ -668,6 +677,7 @@ label door_event_jan_1_2:
     $ qm += 4
     $ vx += 2
     $ advance_time(1)
+    $ reset_day()
     $ current_day_formatted = get_day_formatted()
     call check_month_change
     call show_interact_panel

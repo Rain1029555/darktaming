@@ -1814,7 +1814,7 @@ screen interact_panel():
     
     
     
-    # 透明可交互按钮（门）- 动态调用对应月份的事件
+        # 门按钮 - 改为进入大地图
     imagebutton:
         xpos 1500
         ypos 500
@@ -1826,10 +1826,10 @@ screen interact_panel():
         activate_sound "audio/click.ogg"
         action [
             Hide("interact_panel"),
-            Jump(f"door_event_{current_month_lower}")  # 动态调用对应月份的事件
+            Show("map_panel", transition=dissolve)
         ]
-
     use attribute_panel
+    use stamina_bar
     
 ## 属性面板屏幕（作为 interact_panel 的子面板）################################################################
 ## 属性面板屏幕（作为 interact_panel 的子面板）################################################################
